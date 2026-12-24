@@ -5,7 +5,7 @@ interface Props {
   slide: HeroSlideData;
   index: number;
   isActive: boolean;
-  /** Jewel-free copy of the shared product backdrop, kept under every slide */
+  /** Shared backdrop that shows through the transparent jewel cutouts */
   backdrop?: boolean;
 }
 
@@ -191,7 +191,7 @@ const srcset = isCritical ? undefined : `${slide.image.replace('.avif', '-1280.a
 
     /* 16:9 art puts jewel in middle 56% of height; at 85dvh from 16dvh it sits
        between copy (ends ~32dvh) and arrows. Top band matches art's teal edge. */
-    .hero-slide.is-product .slide-artwork-wrapper {
+    .hero-slide.is-backdrop .slide-artwork-wrapper {
       background: #103236;
     }
 

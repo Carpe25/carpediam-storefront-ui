@@ -27,7 +27,7 @@ export const heroSlides: HeroSlideData[] = [
   {
     id: 2,
     slug: 'the-meher-necklace',
-    image: '/Homepage-2.avif',
+    image: '/Homepage-the-meher-necklace.avif',
     alt: 'The Meher Necklace',
     title: 'THE MEHER NECKLACE',
     description: 'Emerald, pearls, diamonds,\nonyx in 14kt Gold',
@@ -43,7 +43,7 @@ export const heroSlides: HeroSlideData[] = [
   {
     id: 3,
     slug: 'polki-fresco-earrings',
-    image: '/Homepage-3.avif',
+    image: '/Homepage-polki-fresco-earrings.avif',
     alt: 'Polki Fresco Earrings',
     title: 'POLKI FRESCO EARRINGS',
     description: 'Uncut diamonds, diamonds,\nenamel work in 14kt gold',
@@ -59,7 +59,7 @@ export const heroSlides: HeroSlideData[] = [
   {
     id: 4,
     slug: 'meher-pearl-earrings',
-    image: '/Homepage-4.avif',
+    image: '/Homepage-meher-pearl-earrings.avif',
     alt: 'Meher Pearl Earrings',
     title: 'MEHER PEARL EARRINGS',
     description: 'Emerald, ruby, pearls,\ndiamonds, onyx in 14kt Gold',
@@ -75,7 +75,7 @@ export const heroSlides: HeroSlideData[] = [
   {
     id: 5,
     slug: 'florence-ring',
-    image: '/Homepage-5.avif',
+    image: '/Homepage-florence-ring.avif',
     alt: 'Florence Ring',
     title: 'FLORENCE RING',
     description: 'Carved tanzanite, ruby,\ndiamonds in 14kt Gold',
@@ -91,7 +91,7 @@ export const heroSlides: HeroSlideData[] = [
   {
     id: 6,
     slug: 'emerald-saber-pendant',
-    image: '/Homepage-6.avif',
+    image: '/Homepage-emerald-saber-pendant.avif',
     alt: 'Emerald Saber Pendant',
     title: 'EMERALD SABER PENDANT',
     description: 'Emerald, ruby, diamonds,\nonyx in 14kt Gold',
@@ -107,7 +107,7 @@ export const heroSlides: HeroSlideData[] = [
   {
     id: 7,
     slug: 'the-gajratna-kada',
-    image: '/Homepage-7.avif',
+    image: '/Homepage-the-gajratna-kada.avif',
     alt: 'The Gajratna Kada',
     title: 'THE GAJRATNA KADA',
     description: 'Uncut diamonds, ruby, emerald,\ndiamonds in 14kt Gold',
@@ -123,7 +123,7 @@ export const heroSlides: HeroSlideData[] = [
   {
     id: 8,
     slug: 'rosette-polki-studs',
-    image: '/Homepage-8.avif',
+    image: '/Homepage-rosette-polki-studs.avif',
     alt: 'Rosette Polki Studs',
     title: 'ROSETTE POLKI STUDS',
     description: 'Uncut diamonds,\ndiamonds in 14kt Gold',
@@ -139,7 +139,7 @@ export const heroSlides: HeroSlideData[] = [
   {
     id: 9,
     slug: 'bee-tanzanite-earrings',
-    image: '/Homepage-9.avif',
+    image: '/Homepage-bee-tanzanite-earrings.avif',
     alt: 'Bee Tanzanite Earrings',
     title: 'BEE TANZANITE EARRINGS',
     description: 'Carved tanzanite, ruby,\ndiamonds in 14kt Gold',

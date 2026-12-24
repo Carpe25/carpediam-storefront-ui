@@ -187,8 +187,9 @@ const otherProducts = heroSlides
     top: 6.5rem;
   }
 
+  /* Jewel images are transparent cutouts, so the wrapper supplies the backdrop */
   .product-visual-wrapper {
-    background-color: var(--color-bg-darker);
+    background: var(--color-bg-darker) url('/Homepage-backdrop-1280.avif') center / cover no-repeat;
     border: 1px solid var(--color-border-subtle);
     overflow: hidden;
     position: relative;
@@ -383,7 +384,7 @@ const otherProducts = heroSlides
   .item-visual-mask {
     aspect-ratio: 16/9;
     overflow: hidden;
-    background-color: var(--color-bg-darker);
+    background: var(--color-bg-darker) url('/Homepage-backdrop-1280.avif') center / cover no-repeat;
     border: 1px solid var(--color-border-subtle);
   }
 
